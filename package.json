@@ -65,7 +65,7 @@
     "ts-node": "^10.9.2",
     "tsconfig-paths": "^4.2.0",
     "typescript": "5.2.2",
-    "storybook": "8.5.5",
+    "storybook": "8.6.17",
     "storybook-addon-mock": "5.0.0",
     "@storybook/addon-essentials": "8.5.5",
     "@storybook/addon-interactions": "8.5.5",
