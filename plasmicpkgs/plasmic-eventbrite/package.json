@@ -48,6 +48,6 @@
   "dependencies": {
     "@types/uuid": "^9.0.2",
     "change-case": "^4.1.2",
-    "uuid": "^9.0.0"
+    "uuid": "^14.0.0"
   }
 }
