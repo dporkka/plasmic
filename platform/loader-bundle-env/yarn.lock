@@ -3523,9 +3523,9 @@
   integrity sha512-0kELaGSIDBKvcgS4zkjz1PeddatrjYcmMWOlAuAPwAeccUrPHdUqo/J6LiymHHEiJT5NrF1UVwxY14f+fy4WQw==
 
 "@protobufjs/utf8@^1.1.0":
-  version "1.1.0"
-  resolved "https://registry.yarnpkg.com/@protobufjs/utf8/-/utf8-1.1.0.tgz#a777360b5b39a1a2e5106f8e858f2fd2d060c570"
-  integrity sha512-Vvn3zZrhQZkkBE8LSuW3em98c0FwgO4nxzv6OdSxPKJIEKY2bGbHn+mhGIPerzI4twdxaP8/0+06HBpwf345Lw==
+  version "1.1.1"
+  resolved "https://registry.yarnpkg.com/@protobufjs/utf8/-/utf8-1.1.1.tgz#eaee5900122c110a3dbcb728c0597014a2621774"
+  integrity sha512-oOAWABowe8EAbMyWKM0tYDKi8Yaox52D+HWZhAIJqQXbqe0xI/GV7FhLWqlEKreMkfDjshR5FKgi3mnle0h6Eg==
 
 "@radix-ui/primitive@1.0.1":
   version "1.0.1"
@@ -6172,8 +6172,7 @@ ansi-styles@^4.0.0, ansi-styles@^4.1.0:
     color-convert "^2.0.1"
 
 "ant-design-pro-form-stub@link:./internal_pkgs/ant-design-pro-form-stub":
-  version "0.0.0"
-  uid ""
+  version "0.0.1"
 
 antd@4.19.3, antd@^4.19.5:
   version "4.19.3"
@@ -6939,8 +6938,7 @@ emoji-regex@^8.0.0:
   integrity sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A==
 
 "enquire-js@link:./internal_pkgs/enquire-js":
-  version "0.0.0"
-  uid ""
+  version "2.1.6"
 
 enquire.js@^2.1.6:
   version "2.1.6"
@@ -8374,8 +8372,7 @@ picomatch@^2.3.1:
   integrity sha512-JU3teHTNjmE2VCGFzuY8EXzCDVwEqB2a8fsIvwaStHhAWJEeVd1o1QD80CU6+ZdEXXSLbSsuLwJjkCBWqRQUVA==
 
 "plasmic-internal-noop-func@link:./internal_pkgs/noop-func":
-  version "0.0.0"
-  uid ""
+  version "0.0.1"
 
 pluralize@^8.0.0:
   version "8.0.0"
@@ -9943,8 +9940,7 @@ slash@^2.0.0:
   integrity sha512-ZYKh3Wh2z1PpEXWr0MpSBZ0V6mZHAQfYevttO11c51CaWjGTaadiKZ+wVt1PbMlDV5qhMFslpZCemhwOK7C89A==
 
 "slick-carousel-theme@link:./internal_pkgs/slick-carousel-theme":
-  version "0.0.0"
-  uid ""
+  version "0.0.1"
 
 slick-carousel@^1.8.1:
   version "1.8.1"
