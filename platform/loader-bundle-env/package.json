@@ -59,7 +59,7 @@
     "@plasmicpkgs/tiptap": "^0.0.3",
     "ant-design-pro-form-stub": "link:./internal_pkgs/ant-design-pro-form-stub",
     "antd": "^5.7.3",
-    "axios": "^1.5.1",
+    "axios": "^1.15.2",
     "chart.js": "^4.2.1",
     "copy-to-clipboard": "^3.3.3",
     "dayjs": "^1.11.10",
@@ -83,7 +83,7 @@
     "slick-carousel": "^1.8.1",
     "slick-carousel-theme": "link:./internal_pkgs/slick-carousel-theme",
     "tinycolor2": "^1.6.0",
-    "uuid": "^9.0.1",
+    "uuid": "^14.0.0",
     "zod": "^3.22.4"
   },
   "resolutions": {
