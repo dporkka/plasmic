@@ -78,7 +78,7 @@
     "typescript-json-schema": "^0.45.0",
     "upath": "^1.2.0",
     "utility-types": "^3.10.0",
-    "uuid": "^8.3.1",
+    "uuid": "^14.0.0",
     "winston": "^3.3.3",
     "wrap-ansi": "^7.0.0",
     "yargs": "^15.4.1"
