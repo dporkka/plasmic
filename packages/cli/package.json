@@ -19,7 +19,7 @@
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
-    "@babel/core": "^7.12.3",
+    "@babel/core": "^8.0.1",
     "@babel/generator": "^7.12.1",
     "@babel/parser": "^7.12.3",
     "@babel/preset-typescript": "^7.12.1",
@@ -49,7 +49,7 @@
     "@types/yargs": "^15.0.5",
     "@typescript-eslint/eslint-plugin": "^5.61.0",
     "@typescript-eslint/parser": "^5.61.0",
-    "axios": "^0.21.1",
+    "axios": "^1.18.0",
     "chalk": "^4.1.0",
     "cli-progress": "^3.12.0",
     "esbuild": "0.17.18",
